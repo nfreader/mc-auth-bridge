@@ -1,0 +1,12 @@
+knpu_oauth2_client:
+    clients:
+        auth:
+            type: generic
+            provider_class: App\Provider\AuthProvider
+            client_id: '%env(AUTH_CLIENT_ID)%'
+            client_secret: '%env(AUTH_CLIENT_SECRET)%'
+            redirect_route: auth.finish
+            redirect_params: {}
+            use_state: true
+            provider_options: 
+                authHost: '%env(AUTH_HOST)%'

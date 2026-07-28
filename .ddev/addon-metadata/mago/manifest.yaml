@@ -1,0 +1,12 @@
+name: mago
+repository: amateescu/ddev-mago
+version: 1.3.0
+install_date: "2026-07-27T09:59:10-04:00"
+project_files:
+    - commands/web/mago
+    - commands/host/pin-mago-version
+    - web-build/Dockerfile.mago
+global_files: []
+removal_actions:
+    - rm web-build/Dockerfile.mago
+    - rm commands/host/pin-mago-version

@@ -1,0 +1,9 @@
+[source]
+paths = ["src", "tests"]
+
+[formatter]
+print-width = 80
+trailing-comma = false
+null-type-hint = "Question"
+preserve-breaking-member-access-chain = true
+preserve-breaking-argument-list = true

@@ -1,0 +1,2 @@
+#ddev-generated
+COPY --from=ghcr.io/carthage-software/mago:latest /usr/local/bin/mago /usr/local/bin/mago
